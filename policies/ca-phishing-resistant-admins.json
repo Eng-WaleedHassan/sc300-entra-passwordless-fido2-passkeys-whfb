@@ -1,0 +1,8 @@
+{
+  "displayName": "CA-SEC02 - Require Phishing-Resistant MFA (FIDO2/Passkey/WHfB) for Privileged Roles",
+  "state": "enabledForReportingButNotEnforced",
+  "grantControls": {
+    "operator": "OR",
+    "authenticationStrength": { "id": "00000000-0000-0000-0000-000000000004" }
+  }
+}
